@@ -1,0 +1,2 @@
+# somtojoel
+simple github practice
